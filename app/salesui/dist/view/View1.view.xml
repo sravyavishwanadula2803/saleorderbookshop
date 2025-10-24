@@ -1,0 +1,32 @@
+<mvc:View
+    controllerName="salesui.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:layout="sap.ui.layout">
+    
+    <Page id="_IDGenPage1" title="Create Sale Order">
+        <ScrollContainer id="_IDGenScrollContainer" vertical="true">
+            <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+
+                <!-- Order ID -->
+                <Label id="_IDGenLabel" text="Order ID" />
+                <Input id="_IDGenInput" value="{form>/OrderID}" placeholder="Enter Order ID" />
+
+                <!-- Customer Details -->
+                <Label id="_IDGenLabel1" text="Customer Name" />
+                <Input id="_IDGenInput1" value="{form>/CustomerName}" placeholder="Enter Customer Name" />
+
+                <Label id="_IDGenLabel2" text="Order Date" />
+                <DatePicker id="_IDGenDatePicker" value="{form>/OrderDate}" displayFormat="yyyy-MM-dd" />
+
+                <!-- Items -->
+                <Label id="_IDGenLabel3" text="Items" />
+                <VBox id="itemsContainer" />
+
+                <Button id="_IDGenButton" text="Add Item" type="Emphasized" press="onAddItem" class="sapUiSmallMarginTop"/>
+                <Button id="_IDGenButton1" text="Place Order" type="Accept" press="onPlaceOrder" class="sapUiSmallMarginTop"/>
+
+            </VBox>
+        </ScrollContainer>
+    </Page>
+</mvc:View>

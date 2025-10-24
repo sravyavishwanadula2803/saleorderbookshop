@@ -1,0 +1,29 @@
+### Create a SaleOrder with multiple items
+POST http://localhost:4004/odata/v4/sale-order/SaleOrders
+Content-Type: application/json
+
+{
+  "OrderID": 1003,
+  "CustomerName": "sravyadaksha",
+  "OrderDate": "2025-10-23T12:00:00Z",
+  "TotalAmount": 150.00,
+  "items": [
+    {
+      "LineNumber": 1,
+      "ProductName": "Book Ahgh daksha j",
+      "Quantity": 2,
+      "Price": 50.00
+    },
+    {
+      "LineNumber": 2,
+      "ProductName": "Book viya Bsadhb",
+      "Quantity": 1,
+      "Price": 50.00
+    }
+  ]
+}
+
+
+
+###
+GET   http://localhost:4004/odata/v4/sale-order/SaleOrders?$expand=items
